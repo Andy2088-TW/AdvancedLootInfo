@@ -12,6 +12,7 @@
 - Fixed mobs on loot pages keeping the previous world in memory on Fabric
 - Fixed auto-detected tooltips losing the names of nested values
 - Fixed auto-detected global loot modifiers listing conditions the page already fulfils
+- Fixed global loot modifiers with an inverted condition appearing on every loot table
 - Fletcher's tipped arrow trade says its potion is random
 - Fixed the minimum recipe viewer version not being checked
 - Fixed conditions that check a random number missing from the drop chance
@@ -42,6 +43,7 @@
 - Drop chances include every roll of the loot pool and of referenced loot tables
 - Added the average number of items dropped
 - Added the chance per roll to advanced tooltips
+- Updated Traditional Chinese translation (Andy2088-TW)
 
 ## [2.6.0]
 
